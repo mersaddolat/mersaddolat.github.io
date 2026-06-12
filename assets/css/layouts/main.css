@@ -4,7 +4,7 @@ html, #root, main {
 }
 
 body {
-    background-color: #FFD600;
+    background-color: #06b6d4;
     background-image: url("/assets/image/background.jpg");
     background-size: cover;
     background-repeat: no-repeat;
@@ -28,12 +28,12 @@ main {
 
 ::-moz-selection {
     color: #212121;
-    background: #ead880;
+    background: rgba(6, 182, 212, 0.35);
 }
 
 ::selection {
     color: #212121;
-    background: #ead880;
+    background: rgba(6, 182, 212, 0.35);
 }
 
 
@@ -47,5 +47,5 @@ main {
 }
 
 .simplebar-scrollbar::before {
-    background: #ead880 !important;
+    background: rgba(6, 182, 212, 0.35) !important;
 }
